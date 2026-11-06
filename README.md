@@ -66,12 +66,7 @@
 
 ### Blueprint Security Dashboard Overview
 
-<div align="center">
-  <img src="img/Dashboard.png" alt="Blueprint Main Security Dashboard" style="border: 2px solid #ddd; border-radius: 8px; max-width: 100%; height: auto;">
-  <br><strong>Blueprint Main Security Dashboard</strong>
-</div>
-
----
+  
 
 ## Quick Start Guide
 
