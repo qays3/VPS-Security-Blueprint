@@ -64,10 +64,6 @@
 
 ---
 
-### Blueprint Security Dashboard Overview
-
-  
-
 ## Quick Start Guide
 
 ### Automated Installation
@@ -88,77 +84,15 @@ sudo ./run.sh -h
 sudo Blueprint.sh
 ```
 
-<div align="center">
-  <img src="img/Blueprint.png" alt="Blueprint Command Line Interface" style="border: 2px solid #ddd; border-radius: 8px; max-width: 100%; height: auto;">
-  <br><strong>Blueprint Command Line Interface</strong>
-</div>
-
-
-
 **Blueprint Features:**
 - System Dashboard
-
-<div align="center">
-  <img src="img/1.png" alt="System Dashboard" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
-- Service Control  
-
-<div align="center">
-  <img src="img/2.png" alt="Service Control" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
-<div align="center">
-  <img src="img/3.png" alt="Service Control Options" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
+- Service Control
 - IP Management
-
-<div align="center">
-  <img src="img/4.png" alt="IP Management" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
 - Port Configuration
-
-<div align="center">
-  <img src="img/5.png" alt="Port Configuration" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
-<div align="center">
-  <img src="img/6.png" alt="Port Settings" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
 - Log Analysis
-
-<div align="center">
-  <img src="img/7.png" alt="Log Analysis" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
-<div align="center">
-  <img src="img/8.png" alt="Log Details" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
 - Firewall Rules
-
-<div align="center">
-  <img src="img/9.png" alt="Firewall Rules" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
 - Network Monitor
-
-<div align="center">
-  <img src="img/10.png" alt="Network Monitor" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
 - Backup/Restore
-
-<div align="center">
-  <img src="img/11.png" alt="Backup" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
-
-<div align="center">
-  <img src="img/12.png" alt="Restore" style="border: 2px solid purple; max-width: 100%; height: auto;">
-</div>
 
 ### Essential Command Reference
 
